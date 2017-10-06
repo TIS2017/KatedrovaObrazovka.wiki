@@ -1,0 +1,1 @@
+Zoznam stretnutí s cvičiacim:
