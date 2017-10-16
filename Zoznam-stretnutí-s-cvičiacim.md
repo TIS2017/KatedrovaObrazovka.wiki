@@ -1,3 +1,4 @@
 Zoznam stretnutí s cvičiacim:
 
 * [[1. stretnutie - 12.10.2017]]
+* [[2. krátke stretnutie - 16.10.2017]]
