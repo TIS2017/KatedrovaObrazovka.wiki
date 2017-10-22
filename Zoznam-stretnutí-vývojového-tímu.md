@@ -1,0 +1,1 @@
+[1. stretnutie vyvojarov 22.10.2017](https://github.com/TIS2017/KatedrovaObrazovka/wiki/1.-stretnutie-v%C3%BDvoj%C3%A1rov,-22.10.2017)
