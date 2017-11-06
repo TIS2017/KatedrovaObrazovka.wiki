@@ -1,0 +1,18 @@
+Prítomní: Ondrej Hrušovský, cvičiaci<br>
+Dátum: ''6.11.2017''
+
+Agenda:
+
+# rekapitulácia posledného obdobia
+# stav dokumentov
+# úlohy do najbližšieho obdobia
+
+1. rekapitulácia posledného obdobia
+
+Ondrej - dokončoval kat. požiadaviek, začal s prehľadom technológií zobrazovania; zúčastnil sa stretnutia s vedúcim, Simona - komunikácia s vedúcim, korektúra.
+
+2. stav dokumentov, prosím pridať potvrdenie od zadávateľa na github. Návrh by mal byť do 13. ale posúvame termín kvôli posunu so stretnutím so zadávateľom, ale pokúsiť sa aj tak stihnúť čo najskôr.
+na základe pripomienky od zadávateľa o možnosti editovania obsahu ruČne navrhujem namiesto relačnej db použiť len súborový systém, textové konfiguračné súbory a adresárovú štruktúru. jedna z možností je aby sa to všetko nachádzalo na servri dostupné z klienta nejakým spôsobom (napríklad pomocou pscp.exe).
+návrh - časť A sa nás netýka, Časť B - formáty všetkých súborov a adresárových štruktúr aj na klientovi aj na servri, časť C nakresliť všetko, poslať cvičiacemu a potom zadávateľovi, časť D - triedny diagram a sekvenčný diagram takého use case, kde používateľ pridá nový obsah, potom ho admin potvrdí a nakoniec sa zobrazí na klientovi, entity by mali byť buď komponenty, alebo ešte lepšie jednotlivé triedy. Oba diagramy potrebujú textový popis, v prípade triedneho aj vysvetlenie public metód tried (aspon jeden riadok ku každej) - odporúčam generovať triedny diagram priamo z kódu a v časti D by malo byť nájditeľné pre každú požiadavku z katalógu požiadaviek ako sa bude implementovať.
+
+3. čím skôr posielať časti návrhu na kontrolu, srtetnutie až o dva týždne.
