@@ -1,0 +1,18 @@
+Prítomní: Ondrej Hrušovský, Simona Bačkovská, cvičiaci<br>
+Dátum: ''6.11.2017''
+
+Agenda:
+
+# rekapitulácia posledného obdobia
+# stav dokumentov
+# úlohy do najbližšieho obdobia
+
+1. rekapitulácia posledného obdobia: Ondrej - rozdelenie implementácie, generovanie triedneho diagramu, Simona - návrh GUI.
+
+2. pozerame si navrh gui - textove oznamy staci aj jedna text area, kde poriadie riadkov urcuje poradie textovych sprav, pridat k od-do datum, pridat moznost nahrat aplikaciu (.zip) + text field s prikazom, ktorym sa app startuje, zvazit, ci
+neodstranit but. upravit - staci zobrazit podrobnosti kliknutim na polozku, zvazit pridat view pre navstevnika, kde
+vidi vsetko aktualne naraz.
+
+3. pridat specifikaciu persistentnych dat a komunikacneho protokolu medzi klient a server, dokoncit navrh gui, dat
+ho schvalit uz hned zadavatelovi (prediskutovat), pridat jeden sekvencny diagram, pouzite kniznice/technologie, ciel 
+je co najskor dokoncit navrh. a pripravit postup implementacie pre vyvojovy tim.
