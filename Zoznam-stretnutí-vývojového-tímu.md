@@ -5,3 +5,5 @@
 [3. stretnutie vyvojarov 21.11.2017](https://github.com/TIS2017/KatedrovaObrazovka/wiki/3.-stretnutie-vyvojarov-21.11.2017)
 
 [4. stretnutie vyvojarov 29.11.2017](https://github.com/TIS2017/KatedrovaObrazovka/wiki/4.-stretnutie-vyvojarov-29.11.2017)
+
+[5. stretnutie vyvojarov 12.12.2017](https://github.com/TIS2017/KatedrovaObrazovka/wiki/5.-stretnutie-vyvojarov-12.12.2017)
