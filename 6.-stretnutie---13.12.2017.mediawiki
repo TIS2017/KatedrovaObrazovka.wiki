@@ -1,0 +1,14 @@
+Prítomní: Ondrej Hrušovský, Simona Bačkovská, cvičiaci<br>
+Dátum: ''13.12.2017''
+
+Agenda:
+
+# rekapitulácia posledného obdobia
+# stav dokumentov
+# úlohy do najbližšieho obdobia
+
+1. Simona - navrh rozhrania, Ondrej - diagramy v navrhu. 
+
+2. prezerame dokument navrh, komentare priamo v dokumente, priebežne zapracujte, ale kritické je začať pracovať na implementácii.
+
+3. predviesť spustiteľný program, ktorý niečo už ukazuje, ideálne podľa konfiguračných súborov. priebežne vytvoriť testovacie scenáre.
